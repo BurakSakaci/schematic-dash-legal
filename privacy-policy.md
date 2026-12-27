@@ -30,7 +30,7 @@ The iOS v1.0 release of Schematic Dash does not use analytics or crash reporting
 
 ## Children
 
-Schematic Dash is not directed to children under 13.
+Schematic Dash is suitable for all ages. The iOS v1.0 release does not collect personal information from anyone, including children.
 
 ## Third-Party Services
 
